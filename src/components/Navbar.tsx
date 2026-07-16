@@ -38,9 +38,14 @@ const Navbar = () => {
       <div className={`section-padding section-container flex items-center justify-between transition-all duration-300 ${
         scrolled ? "h-16" : "h-20"
       }`}>
-        <Link to="/" className="font-heading text-2xl font-bold text-foreground tracking-wide flex items-center gap-1">
-          <span className="text-bordeaux font-extrabold text-xl">|</span>
-          HENA <span className="text-bordeaux">BTP</span>
+        <Link to="/" className="flex items-center gap-3">
+          <div className="h-14 w-14  rounded-lg p-1 flex items-center justify-center shadow-sm">
+            <img src="/images/1780764244612.png" alt="HENA BTP — Groupe HSE" className="h-full w-full object-contain" />
+          </div>
+          <div className="flex flex-col">
+            <span className="font-heading text-lg font-bold text-foreground tracking-wide leading-tight">HENA <span className="text-bordeaux">BTP</span></span>
+            <span className="text-[10px] text-muted-foreground tracking-[0.2em] uppercase">Groupe HSE</span>
+          </div>
         </Link>
 
         <div className="hidden lg:flex items-center gap-2 xl:gap-4">

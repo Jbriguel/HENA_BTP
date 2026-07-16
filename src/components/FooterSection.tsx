@@ -28,10 +28,17 @@ const FooterSection = () => {
 
           {/* Brand col */}
           <div className="lg:col-span-1">
-            <h3 className="font-heading text-2xl font-bold text-background mb-1">
-              HENA <span className="text-bordeaux">BTP</span>
-            </h3>
-            <p className="text-bordeaux text-xs tracking-[0.3em] uppercase font-semibold mb-5">Groupe HSE — Construction & Travaux Publics</p>
+            <div className="flex items-center gap-3 mb-4">
+              <div className="h-12 w-12 bg-white rounded-lg p-1.5 flex items-center justify-center shadow-sm">
+                <img src="/images/1780764244612.png" alt="HENA BTP — Groupe HSE" className="h-full w-full object-contain" />
+              </div>
+              <div className="flex flex-col">
+                <h3 className="font-heading text-xl font-bold text-background leading-tight">
+                  HENA <span className="text-bordeaux">BTP</span>
+                </h3>
+                <p className="text-bordeaux text-[10px] tracking-[0.2em] uppercase font-semibold">Groupe HSE</p>
+              </div>
+            </div>
             <p className="text-background/60 text-sm leading-relaxed mb-8">{t.footer.desc}</p>
             <div className="flex gap-3">
               {socials.map(({ Icon, href, label }) => (
